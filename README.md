@@ -72,7 +72,6 @@
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ElieBsd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ElieBsd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&hide=html,bibtex%20style,jinja,makefile&langs_count=6" alt="Top languages"/>
 </p>
 
 <p align="center">
