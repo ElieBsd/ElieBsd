@@ -31,7 +31,7 @@
 </p>
 
 - 🎓 **MSc student in Cyber Security** in the joint **EPFL – ETH Zürich** master's program
-- 🏛️ **BSc in Computer Science** from the **University of Geneva**: my thesis was on *dynamic programming for SAT formulas* (#SAT & MaxSAT, knowledge compilation), written in C
+- 🏛️ **BSc in Computer Science** from the **University of Geneva**, graduated with a **5.35/6** overall GPA (**5.8/6** in my final year). My thesis was on *dynamic programming for SAT formulas* (#SAT & MaxSAT, knowledge compilation), written in C
 - 🔬 Currently working on **copy detection pattern authentication** (anti-counterfeiting with ML) with the SIP lab at UNIGE, as part of EPFL's CS-433 Machine Learning course
 - 📚 This semester: **Machine Learning**, **Computer Security**, **Algebra**
 - 🌱 On the side, I'm curious about pretty much everything and I love building things just to see how they work
